@@ -1,0 +1,10 @@
+﻿payload:
+  - 代理补充列表
+
+  # 域名关键字匹配
+  - DOMAIN-KEYWORD,emby
+  # 域名后缀匹配
+  - DOMAIN-SUFFIX,lite.cn2gias.uk
+  - DOMAIN-SUFFIX,cctv.paoluma.de
+  - DOMAIN-SUFFIX,ykk.emby.moe
+  - DOMAIN-SUFFIX,hohai.eu.org
